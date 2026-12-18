@@ -1,0 +1,62 @@
+{
+  "name": "JMD Services",
+  "tagline": "Rénovation et aménagement intérieur",
+  "address": { "street": "45 allée des Aubépines", "postalCode": "76230", "city": "Isneauville" },
+  "phone": "06 25 66 62 63",
+  "phoneE164": "+33625666263",
+  "experienceYears": 35,
+  "zone": "Isneauville, Rouen et alentours",
+  "history": "",
+  "services": [
+    {
+      "id": "renovation-interieure",
+      "title": "Rénovation intérieure",
+      "intro": "De la transformation d'un espace à la rénovation complète d'un logement.",
+      "items": ["Rénovation complète", "Transformation des espaces", "Création de cloisons", "Isolation", "Pose de plafonds"]
+    },
+    {
+      "id": "menuiserie",
+      "title": "Menuiserie",
+      "intro": "Menuiseries intérieures et extérieures, placards et dressings.",
+      "items": ["Menuiserie intérieure", "Menuiserie extérieure", "Pose de portes et fenêtres", "Fabrication de placards", "Création de dressings"]
+    },
+    {
+      "id": "cuisine-salle-de-bain",
+      "title": "Cuisine et salle de bain",
+      "intro": "Installation et rénovation des pièces d'eau et de la cuisine.",
+      "items": ["Installation de cuisines", "Rénovation de cuisines", "Rénovation de salles de bain", "Pose de carrelage et faïence"]
+    },
+    {
+      "id": "sols-murs",
+      "title": "Sols et murs",
+      "intro": "Parquet, peinture et revêtements muraux.",
+      "items": ["Pose de parquet", "Rénovation de parquet", "Peinture intérieure", "Revêtements muraux"]
+    }
+  ],
+  "galleryCategories": [
+    { "id": "cuisines", "label": "Cuisines rénovées" },
+    { "id": "salles-de-bain", "label": "Salles de bain" },
+    { "id": "parquets", "label": "Parquets" },
+    { "id": "menuiseries", "label": "Menuiseries" },
+    { "id": "dressings", "label": "Dressings" },
+    { "id": "renovations-completes", "label": "Rénovations complètes" }
+  ],
+  "legal": {
+    "companyName": "",
+    "legalForm": "",
+    "capital": "",
+    "siret": "",
+    "rcs": "",
+    "vat": "",
+    "director": "",
+    "email": "",
+    "mediator": "",
+    "dataRetention": "",
+    "domainRegistrar": "",
+    "host": {
+      "name": "Render Services, Inc.",
+      "address": "525 Brannan Street, Suite 300, San Francisco, CA 94107, États-Unis",
+      "website": "https://render.com"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: jmd-services
+    runtime: node
+    plan: starter          # "free" se met en veille : déconseillé pour un site client
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SITE_URL        # ex. https://www.votre-domaine.fr (sans / final)
+        sync: false
+      - key: RESEND_API_KEY  # clé API Resend pour l'envoi des demandes de devis
+        sync: false
+      - key: MAIL_FROM       # ex. "JMD Services <devis@votre-domaine.fr>" (domaine vérifié chez Resend)
+        sync: false
+      - key: CONTACT_TO      # adresse qui reçoit les demandes de devis
+        sync: false
